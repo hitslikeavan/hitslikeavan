@@ -1,46 +1,41 @@
-![Van Lian — Systems and cloud engineering portfolio](assets/header.svg)
+# Hello, I'm Van Lian!
 
-# Hi, I'm Van
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/van-lian-9622a72b7/)
 
-I'm an IT Analyst working with Azure, Microsoft 365 and Windows endpoints. I started in help desk support, where I learned to ask what changed for the person at the keyboard. Today I also work on the systems behind those tickets, from file access and identity to software deployment and patching.
+I'm an IT Analyst in Fort Worth, Texas. I started on the help desk and now work with Azure, Microsoft 365 and Windows endpoints. I like following a support ticket back to its cause, then writing a PowerShell check I can use the next time it happens.
 
-One question connects the projects here. **What evidence would convince me the fix worked?** For a file share, I want to see a user save in the right folder. For a deployment, I check the version on disk. For an automated report, I distinguish an accepted API request from a message that reached its destination.
+## Objective
 
-## Featured work
+I'm working toward a systems or cloud engineering role focused on Azure infrastructure, identity and automation.
 
-| Project | Engineering question | What to inspect |
-|---|---|---|
-| [Azure Files migration and access](https://github.com/hitslikeavan/azure-files-migration-and-access) | Why can someone browse the share but fail to save? | Permission checks and a file comparison that catches same-size edits |
-| [Python build automation](https://github.com/hitslikeavan/python-windows-build-automation) | How do I build a patch within an application's supported Python line? | [Successful Windows build](https://github.com/hitslikeavan/cpython-31318-windows-build/actions/runs/44767116361), checksums and pilot selection |
-| [Defender vulnerability remediation](https://github.com/hitslikeavan/defender-vulnerability-remediation) | Did a device get fixed or stop reporting? | KQL and a comparison that keeps stale devices open |
-| [Azure Automation and Graph reporting](https://github.com/hitslikeavan/azure-automation-graph-reporting) | Why did a report log success after a mail failure? | Paginated results, retry behavior and delivery checks |
+## Skills and featured projects
 
-## More by discipline
+Open a project for the full walkthrough or select an example to see the PowerShell output. The examples use fictional data and run locally without a company account.
 
-**Endpoint management and security**
+| Skill | Project | Example |
+| --- | --- | --- |
+| Cloud storage and permissions | [Azure Files migration](https://github.com/hitslikeavan/azure-files-migration-and-access) | [Trace a failed save to an inherited folder permission.](https://github.com/hitslikeavan/azure-files-migration-and-access#run-the-demonstration) |
+| PowerShell and Microsoft Graph | [Azure Automation reporting](https://github.com/hitslikeavan/azure-automation-graph-reporting) | [Retry a throttled request and count each page once.](https://github.com/hitslikeavan/azure-automation-graph-reporting#run-the-demonstration) |
+| Vulnerability management and KQL | [Defender remediation](https://github.com/hitslikeavan/defender-vulnerability-remediation) | [Separate confirmed fixes from devices that stopped reporting.](https://github.com/hitslikeavan/defender-vulnerability-remediation#run-the-demonstration) |
+| Win32 packaging and detection | [Intune application management](https://github.com/hitslikeavan/intune-application-management) | [Catch a partial VPN install after the installer reports success.](https://github.com/hitslikeavan/intune-application-management#run-the-demonstration) |
+| CI/CD and version compatibility | [Python Windows build](https://github.com/hitslikeavan/python-windows-build-automation) | [Choose a pilot device for a Python 3.13 patch.](https://github.com/hitslikeavan/python-windows-build-automation#run-the-demonstration) |
+| Active Directory and Group Policy | [Windows Server home lab](https://github.com/hitslikeavan/windows-server-identity-lab) | [Find a user who should have received a policy but didn’t.](https://github.com/hitslikeavan/windows-server-identity-lab#run-the-demonstration) |
 
-- [Intune application management](https://github.com/hitslikeavan/intune-application-management) covers packaging, detection, reinstall behavior and safe removal.
-- [.NET runtime remediation](https://github.com/hitslikeavan/dotnet-runtime-remediation) separates software families, architectures and side-by-side versions.
-- [Windows Autopatch and security baselines](https://github.com/hitslikeavan/windows-autopatch-and-security-baselines) compares policy sources against device evidence.
+## Tools
 
-**Identity and cloud integration**
+- **Cloud and identity** · Azure Files, Microsoft Entra ID, Azure Automation, Microsoft 365
+- **Endpoint management** · Intune, Defender Vulnerability Management, Windows Autopatch, WinGet
+- **Networking and labs** · DNS, SMB, Kerberos, VMware, Windows Server 2022, Active Directory
+- **Scripting and automation** · PowerShell, KQL, Microsoft Graph, GitHub Actions, Logic Apps, Power Automate
 
-- [Windows Server identity lab](https://github.com/hitslikeavan/windows-server-identity-lab) documents my VMware domain, DNS checks and Group Policy testing.
-- [Azure Logic Apps and Power Automate](https://github.com/hitslikeavan/azure-logic-apps-alert-automation) explores how to route application failures and avoid duplicate notifications.
+## Education and certifications
 
-## Tools I work with
+I hold a B.S. in Information Technology with a concentration in Software Development. I'm currently studying for **AZ-104**, the Microsoft Azure Administrator exam.
 
-| Area | Technologies |
-|---|---|
-| Cloud and identity | Azure Files, Entra ID, Azure RBAC, Active Directory, Microsoft 365 |
-| Endpoint operations | Microsoft Intune, Defender Vulnerability Management, Windows Autopatch, WinGet |
-| Automation | PowerShell, Microsoft Graph, Azure Automation, GitHub Actions, Logic Apps, Power Automate |
-| Infrastructure and diagnostics | Windows Server, Group Policy, DNS, SMB, Kerberos, KQL |
+## More projects
 
-## Education and current learning
+- [.NET runtime remediation](https://github.com/hitslikeavan/dotnet-runtime-remediation) — Check which runtime versions can coexist and which need a patch.
+- [Windows Autopatch and security baselines](https://github.com/hitslikeavan/windows-autopatch-and-security-baselines) — Investigate conflicting update settings across Group Policy and Intune.
+- [Azure Logic Apps and Power Automate](https://github.com/hitslikeavan/azure-logic-apps-alert-automation) — Route application alerts and suppress duplicate notifications.
 
-I hold a B.S. in Information Technology with a concentration in Software Development. I'm **studying for AZ-104**, the Microsoft Azure Administrator exam. My goal is to move into systems and cloud engineering with a focus on Azure identity, reliable infrastructure and automation.
-
-## How to read these projects
-
-I describe my enterprise contributions, personal lab work and portfolio reconstructions separately. The demonstrations use fictional inputs. Each project includes a local PowerShell example and tests, so you can inspect the decision without connecting to a company environment.
+[View my successful CPython Windows build on GitHub Actions](https://github.com/hitslikeavan/cpython-31318-windows-build/actions/runs/44767116361)
