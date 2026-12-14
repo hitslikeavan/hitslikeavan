@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="232" viewBox="0 0 1140 232">
+<title>Van Lian — Systems and cloud engineering portfolio</title>
+<defs>
+ <linearGradient id="bg" x2="1" y2="0.7"><stop stop-color="#0b2235"/><stop offset="1" stop-color="#153e54"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.1" fill="#78c4ca" opacity=".35"/></pattern>
+ <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".62" stop-color="white"/></linearGradient>
+ <mask id="mask"><rect x="520" width="620" height="232" fill="url(#fade)"/></mask>
+</defs>
+<rect width="1140" height="232" rx="14" fill="url(#bg)"/>
+<rect x="520" width="620" height="232" fill="url(#grid)" mask="url(#mask)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<path d="M50 52h33" stroke="#59dec0" stroke-width="4"/>
+<text x="98" y="58" font-size="17" fill="#92e9d3" letter-spacing="3" font-weight="600">ENGINEERING PORTFOLIO</text>
+<text x="46" y="134" font-size="70" letter-spacing="-2" font-weight="700" fill="#fff">Van Lian</text>
+<text x="50" y="186" font-size="27" fill="#d3e7ef">Azure infrastructure · Windows systems · Automation</text>
+</g>
+<g stroke-linejoin="round" stroke-width="2.5">
+<path d="M795 145l120-55 120 55-120 56z" fill="#12364d" stroke="#74a5be"/>
+<path d="M795 115l120-55 120 55-120 56z" fill="#185574" stroke="#74c7df"/>
+<path d="M795 85l120-55 120 55-120 56z" fill="#126565" stroke="#75e3ca"/>
+<path d="M855 85h42l18-14 18 14h42m-60-14v32" fill="none" stroke="#a9f5df"/>
+<g fill="#d4fff0" stroke="#126565"><circle cx="855" cy="85" r="7"/><circle cx="975" cy="85" r="7"/><circle cx="915" cy="71" r="7"/><circle cx="915" cy="103" r="7"/></g>
+</g></svg>
