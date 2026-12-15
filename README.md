@@ -2,7 +2,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/van-lian-9622a72b7/)
 
-I'm an IT Analyst in Fort Worth, Texas. I started on the help desk and now work with Azure, Microsoft 365 and Windows endpoints. I like following a support ticket back to its cause, then writing a PowerShell check I can use the next time it happens.
+I’m an IT Analyst working with Azure, Microsoft 365, and Windows endpoint management. I started on the help desk, where I learned to trace a ticket past the first symptom and figure out what actually broke. Now I turn those findings into reusable PowerShell checks so the next person can diagnose the same issue without starting from scratch.
 
 ## Objective
 
